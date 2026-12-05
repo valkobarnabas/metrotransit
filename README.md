@@ -18,7 +18,7 @@ Shows Metro stops on a map of the Madison area. Hover or click a stop for its na
 
 ## Service changes
 
-Compares the current calendar to the previous one at a stop, as a hybrid page in the browser. Times that moved by 10 minutes or less are yellow, new times are green, and dropped times are red, including whole headings. The stop list uses the same colors when a stop, travel time, stop count, or transfer set changed. Search includes stops that existed only on the previous calendar, shown in red. The current *past* calendar was valid **5/10/26-8/15/26**, while the current *in-effect* calendar is valid **8/16/26-12/5/26**.
+Compares the current calendar to the previous one at a stop, as a hybrid page in the browser. Times that moved by 10 minutes or less are yellow, new times are green, and dropped times are red, including whole headings. The stop list uses the same colors when a stop, travel time, stop count, or transfer set changed. Search includes stops that existed only on the previous calendar, shown in red. The current *past* calendar was valid **8/16/26-12/5/26**, while the current *in-effect* calendar is valid **12/6/26-3/6/27**.
 
 ## Refresh the data
 
@@ -42,4 +42,4 @@ node metrotransit-main/build-data.js --prev path/to/previous.zip
 
 A folder that already contains `stops.txt` works in place of a zip. The current command rewrites `data/pack.json.gz`, `data/served.json.gz`, and `data/stop-meta.json`. A previous calendar also writes `data/prev-pack.json.gz`, `data/prev-served.json.gz`, and stores the source feed as `data/prev-gtfs.tar.gz`. Update the date range in the home-page footer to match the new feed. 
 
-The data currently loaded is valid August 16, 2026 – December 5, 2026. Data provided under license granted by City of Madison, WI, Metro Transit (see [Terms of Use](https://transitdata.cityofmadison.com/MetroTransitDataTermsOfUse.pdf) for details).
+The data currently loaded is valid December 6, 2026 – March 6, 2027. Data provided under license granted by City of Madison, WI, Metro Transit (see [Terms of Use](https://transitdata.cityofmadison.com/MetroTransitDataTermsOfUse.pdf) for details).
